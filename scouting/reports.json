@@ -1,5 +1,27 @@
 [
  {
+  "id": "06b29b41d0f340c9ad87db5d6dad45a0",
+  "slug": "amin-chiakha",
+  "gathered": 1798820527.883716,
+  "name": "Amin Chiakha",
+  "club": "Rosenborg BK",
+  "position": "Striker",
+  "finding": "Amin Chiakha scores prolifically inside the box while creating relatively few big chances.",
+  "shared": 1798820578.5133874,
+  "facts": {
+   "league": "Eliteserien",
+   "nationality": "Algeria (also holds Danish nationality)",
+   "born": "2006-03-12",
+   "minutes": 2486,
+   "rating": 7.67,
+   "level": "Strong",
+   "value": 18.0,
+   "roles": [
+    "Poacher"
+   ]
+  }
+ },
+ {
   "id": "06344823a630462e82ff25335f4c1fee",
   "slug": "alisson-santana",
   "gathered": 1798820301.561641,
