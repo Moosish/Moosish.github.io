@@ -1,5 +1,28 @@
 [
  {
+  "id": "5ef0d95a4044429baae70c9f777dee57",
+  "slug": "dennis-seimen",
+  "gathered": 1798821098.3943357,
+  "name": "Dennis Seimen",
+  "club": "VfB Stuttgart",
+  "position": "Goalkeeper",
+  "finding": "Dennis Seimen ranks above average for shot-stopping and claiming crosses but low for passing accuracy.",
+  "shared": 1798821197.4976103,
+  "facts": {
+   "league": "Bundesliga",
+   "nationality": "Germany (also Romania)",
+   "born": "2005-12-01",
+   "minutes": 810,
+   "rating": 6.84,
+   "level": "Good",
+   "value": 17.0,
+   "roles": [
+    "Shot-stopper",
+    "Cross-claimer"
+   ]
+  }
+ },
+ {
   "id": "36e57d0c1cfa43da8cb14dbefda4061a",
   "slug": "wael-mohya",
   "gathered": 1798820879.4007347,
