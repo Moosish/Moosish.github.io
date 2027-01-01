@@ -7,7 +7,20 @@
   "club": "Red Bull New York",
   "position": "Defensive midfielder",
   "finding": "Adri Mehmeti excels at ball winning and progressive passing, but carries rarely and is dribbled past often.",
-  "shared": 1798819560.3583627
+  "shared": 1798819560.3583627,
+  "facts": {
+   "league": "Major League Soccer",
+   "nationality": "United States, Albania",
+   "born": "2009-04-06",
+   "minutes": 2587,
+   "rating": 7.27,
+   "level": "Strong",
+   "value": 10.0,
+   "roles": [
+    "Deep-lying playmaker",
+    "Ball-winning midfielder"
+   ]
+  }
  },
  {
   "id": "58b8eb75af86417b986b460ba7fe6413",
@@ -17,7 +30,19 @@
   "club": "Red Star Belgrade",
   "position": "Defensive midfielder",
   "finding": "Gashtarov combines high passing volume and ball recovery with limited chance creation in midfield.",
-  "shared": 1798819430.4822638
+  "shared": 1798819430.4822638,
+  "facts": {
+   "league": "Super Liga (Serbia)",
+   "nationality": "North Macedonia",
+   "born": "2006-11-15",
+   "minutes": 1159,
+   "rating": 7.38,
+   "level": "Strong",
+   "value": 3.5,
+   "roles": [
+    "Deep-lying playmaker"
+   ]
+  }
  },
  {
   "id": "a4c64c4d46364c5a8913aacf20141ff8",
@@ -27,7 +52,19 @@
   "club": "Dundee United FC",
   "position": "Central midfielder",
   "finding": "Iqbal ranks high for passing volume, accuracy and dribbling but low aerially.",
-  "shared": 1798819050.0990646
+  "shared": 1798819050.0990646,
+  "facts": {
+   "league": "Scottish Premiership",
+   "nationality": "Iraq",
+   "born": "2003-04-27",
+   "minutes": 1140,
+   "rating": 7.52,
+   "level": "Strong",
+   "value": 2.86,
+   "roles": [
+    "Deep-lying playmaker"
+   ]
+  }
  },
  {
   "id": "4afaced69dc34e81bb8b13a07d05a979",
@@ -37,7 +74,19 @@
   "club": "Union Saint-Gilloise",
   "position": "Central midfielder",
   "finding": "Van de Perre ranks high for defensive work and passing accuracy, low for chance creation.",
-  "shared": 1798818900.5583248
+  "shared": 1798818900.5583248,
+  "facts": {
+   "league": "Belgian First Division A (Jupiler Pro League)",
+   "nationality": "Belgium",
+   "born": "2004-02-12",
+   "minutes": 1401,
+   "rating": 7.86,
+   "level": "Strong",
+   "value": 12.0,
+   "roles": [
+    "Ball-winning midfielder"
+   ]
+  }
  },
  {
   "id": "12b44b3ae7a145c087f70e6e8e519ad1",
