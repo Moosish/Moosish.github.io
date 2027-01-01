@@ -27,13 +27,14 @@ const FOCUS = {
 
 /* The pitch: where the player lines up, attacking from left to right */
 
-const SPOTS = {
+export const SPOTS = {
   Goalkeeper: ["GK", 9, 40], "Centre-back": ["CB", 25, 40], "Right-back": ["RB", 30, 67], "Left-back": ["LB", 30, 13],
   "Wing-back": ["WB", 45, 67], "Defensive midfielder": ["DM", 43, 40], "Central midfielder": ["CM", 60, 40],
   "Right midfielder": ["RM", 64, 67], "Left midfielder": ["LM", 64, 13], "Attacking midfielder": ["AM", 77, 40],
   "Right winger": ["RW", 95, 67], "Left winger": ["LW", 95, 13], "Second striker": ["SS", 92, 40], Striker: ["ST", 107, 40],
 };
-const svg = (tag, attributes, text) => {
+export const LINES = "M0 0H120V80H0ZM60 0V80M0 18H18V62H0M120 18H102V62H120M0 30H6V50H0M120 30H114V50H120M18 32A10 10 0 0 1 18 48M102 32A10 10 0 0 0 102 48";
+export const svg = (tag, attributes, text) => {
   const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
   for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
   if (text) node.textContent = text;
@@ -50,7 +51,7 @@ function pitch(position, others) {
   }
   const box = svg("svg", { viewBox: "-1 -1 122 82", role: "img", "aria-label": `Pitch map, attacking left to right. ${[position, ...also].filter(Boolean).join(", ")}` });
   box.append(
-    svg("path", { class: "lines", d: "M0 0H120V80H0ZM60 0V80M0 18H18V62H0M120 18H102V62H120M0 30H6V50H0M120 30H114V50H120M18 32A10 10 0 0 1 18 48M102 32A10 10 0 0 0 102 48" }),
+    svg("path", { class: "lines", d: LINES }),
     svg("circle", { class: "lines", cx: 60, cy: 40, r: 10 }));
   for (const name of [...also, position]) {
     const [short, x, y] = SPOTS[name] ?? [];

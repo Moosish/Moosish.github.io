@@ -1,62 +1,67 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-    <title>Scouting reports — Thomas Pasley</title>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <meta name="description" content="Football scouting reports researched and written by an AI agent, built by Thomas Pasley."/>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/redesign.css"/>
-    <script src="/assets/js/redesign.js" defer></script>
-    <style>
-        .reports { max-width: 860px; margin: 0 auto; padding: 8rem 1.5rem 5rem; }
-        .reports h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; line-height: 1.2; margin-bottom: 2rem; }
-        .reports li { border-top: 1px solid rgba(148, 163, 184, 0.2); }
-        .reports li a { display: block; padding: 1.5rem 0; }
-        .reports h2 { font-size: 1.35rem; font-weight: 700; }
-        .reports a:hover h2 { color: var(--primary-light); }
-        .reports a:focus-visible { outline: 2px solid var(--primary-light); outline-offset: 4px; }
-        .reports li p { color: var(--text-secondary); max-width: 68ch; }
-        .reports li .about, .reports time { color: var(--text-muted); font-size: 0.9rem; }
-        .reports .about { margin-bottom: 0.5rem; }
-        .reports time { display: block; margin-top: 0.5rem; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>Scouting reports — Thomas Pasley</title>
+<meta name="description" content="Football scouting reports researched and written by an AI agent, built by Thomas Pasley.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/list.js" type="module"></script>
+<style>
+.hero { align-items: center; } .hero h1 { margin: 0; padding: 0; } .hero .pitch { min-height: 0; }
+.spot[role=button] { cursor: pointer; outline: none; }
+.spot[role=button]:is(:hover, :focus-visible) circle { stroke-width: 1.8; }
+.spot[aria-pressed=true] circle { fill: var(--hero-ink); } .spot[aria-pressed=true] text { fill: var(--hero); }
+.spot .count { font-size: 4px; font-weight: 400; }
+#shown { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; min-height: 58px; padding: 12px 0; } #shown p { font-weight: 600; }
+#players { border-top: 2px solid var(--ink); margin-bottom: 14px; }
+#players thead th { font-size: 13px; padding: 10px 24px 10px 0; white-space: nowrap; }
+#players thead button { border: 0; background: none; padding: 0; color: inherit; white-space: nowrap; }
+#players thead button:hover { color: var(--ink); } #players [aria-sort] button { color: var(--ink); font-weight: 600; }
+#players tbody tr { position: relative; } #players tbody tr:hover { background: var(--raised); }
+#players tbody :is(th, td) { padding: 22px 24px 22px 0; } #players tbody tr:last-child > * { border-bottom: 1px solid var(--line); }
+#players tbody th { color: var(--ink); font-size: 15px; font-weight: 400; width: 42%; }
+#players th a { display: block; color: inherit; text-decoration: none; font-size: 27px; font-weight: 800; font-stretch: 112%; line-height: 1.1; letter-spacing: -.025em; overflow-wrap: anywhere; }
+#players th a::after { content: ""; position: absolute; inset: 0; } #players tr:hover a { color: var(--accent); }
+#players th a:focus-visible { outline: 0; } #players th a:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }
+#players th span { display: block; margin-top: 5px; font-weight: 600; } #players th p { margin: 8px 0 6px; max-width: 54ch; }
+#players :is(time, small) { color: var(--muted); font-size: 13px; } #players small { display: block; }
+#players .figure { text-align: right; } #players td.figure { font-size: 27px; font-weight: 700; font-stretch: 72%; line-height: 1.1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#players .closest { width: 190px; padding-left: 12px; } #players .closest b { font-weight: 600; } #players .closest .steps { margin: 8px 0 4px; } #players .steps i { height: 8px; }
+.none { padding: 40px 0; }
+@container (max-width: 860px) {
+  #players, #players tbody { display: block; } #players thead { display: none; }
+  #players tbody tr { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 14px 16px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  #players tbody tr > :is(th, td) { padding: 0; border: 0; width: auto; } #players tbody :is(th, .place, .closest) { grid-column: 1 / -1; }
+  #players .closest { padding-left: 0; } #players .place { display: flex; gap: 12px; align-items: baseline; font-weight: 600; } #players .place small { font-weight: 400; }
+  #players td.figure { text-align: left; } #players td.figure::before { content: attr(data-label); display: block; font-size: 13px; font-weight: 400; font-stretch: 100%; color: var(--muted); }
+}
+</style>
 </head>
 <body>
-
-<nav id="main-nav">
-    <div class="nav-container">
-        <div class="nav-brand">
-            <span class="brand-icon">TP</span>
-            <span class="brand-name">Thomas Pasley</span>
-        </div>
-        <div class="nav-menu" id="navMenu">
-            <a href="/" class="nav-link">Portfolio</a>
-            <a href="/scouting/" class="nav-link active">Scouting</a>
-        </div>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-            <span></span><span></span><span></span>
-        </button>
-    </div>
-</nav>
-
-<main class="reports">
-    <h1>Scouting reports</h1>
-    <ul>
-<li><a href="./ilya-krupskyi/"><h2>Ilya Krupskyi</h2><p class="about">Right-back, FC Kharkiv</p><p>Ilya Krupskyi stands out for attacking creativity and carrying, with moderate defensive volume.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./tony-strata/"><h2>Tony Strata</h2><p class="about">Right-back, Vitória Guimarães SC</p><p>Tony Strata ranks high for chance creation and recoveries, but low for aerial duels won.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./alex-freeman/"><h2>Alex Freeman</h2><p class="about">Right-back, Villarreal CF</p><p>Alex Freeman ranks high for ball recovery and passing accuracy, but low for crossing.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./linus-gechter/"><h2>Linus Gechter</h2><p class="about">Centre-back, Hertha BSC</p><p>Gechter excels at interceptions, duels, and progressive volume, while long-ball accuracy lags behind.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./jarrell-quansah/"><h2>Jarrell Quansah</h2><p class="about">Centre-back, Bayer 04 Leverkusen</p><p>Quansah ranks high for line-breaking passes but low for defensive duel volume and success.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./leonel-flores/"><h2>Leonel Flores</h2><p class="about">Right winger, CA Boca Juniors</p><p>Leonel Flores excels at ball carrying and shot volume, though finishing efficiency remains average.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./kike-salas/"><h2>Kike Salas</h2><p class="about">Centre-back, Sevilla FC</p><p>Kike Salas ranks high for defensive volume and duels, but low for pass accuracy.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./kaio-jorge/"><h2>Kaio Jorge</h2><p class="about">Striker, Cruzeiro</p><p>Kaio Jorge ranks high for scoring and xG but low for aerial duels</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./sergi-dominguez/"><h2>Sergi Domínguez</h2><p class="about">Centre-back, GNK Dinamo Zagreb</p><p>Sergi Domínguez ranks high for touches, aerial duels, and progression, but average defensively.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-<li><a href="./pedro-henrique/"><h2>Pedro Henrique</h2><p class="about">Left-back, Shakhtar Donetsk</p><p>Pedro Henrique ranks high for passing and creativity, but near average for defensive duels.</p><time datetime="2027-01-01">Data from 1 January 2027</time></a></li>
-    </ul>
-</main>
-
+<header class="bar">
+  <a class="brand" href="/">Thomas Pasley</a>
+  <nav aria-label="Website"><a href="/scouting/" aria-current="page">Scouting reports</a></nav>
+</header>
+<main class="report" data-view="read"><div id="report-view"><div class="bi">
+<header class="hero"><h1>Scouting reports</h1><figure class="pitch" id="map"></figure></header>
+<div id="shown" role="status"></div>
+<section aria-label="Players">
+<table id="players"><thead><tr><th scope="col" class="">Player</th><th scope="col" class="">Position</th><th scope="col" class="figure">Age</th><th scope="col" class="figure">Value</th><th scope="col" class="figure">Minutes</th><th scope="col" class="figure">Rating</th><th scope="col" class="closest">Closest role</th></tr></thead><tbody>
+<tr data-position="Right-back"><th scope="row" data-sort="ilya-krupskyi"><a href="./ilya-krupskyi/">Ilya Krupskyi</a><span>FC Kharkiv, Ukrainian Premier League</span><p>Ilya Krupskyi stands out for attacking creativity and carrying, with moderate defensive volume.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Right-back">Right-back<small>Ukraine</small></td><td class="figure" data-label="Age" data-sort="22" data-born="2004-10-02">22</td><td class="figure" data-label="Value" data-sort="2.5">€2.5m</td><td class="figure" data-label="Minutes" data-sort="1350">1,350</td><td class="figure" data-label="Rating" data-sort="">–</td><td class="closest"><b>Ball-carrying full-back</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Right-back"><th scope="row" data-sort="tony-strata"><a href="./tony-strata/">Tony Strata</a><span>Vitória Guimarães SC, Liga Portugal</span><p>Tony Strata ranks high for chance creation and recoveries, but low for aerial duels won.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Right-back">Right-back<small>Romania</small></td><td class="figure" data-label="Age" data-sort="22" data-born="2004-09-07">22</td><td class="figure" data-label="Value" data-sort="5.0">€5m</td><td class="figure" data-label="Minutes" data-sort="1205">1,205</td><td class="figure" data-label="Rating" data-sort="7.38">7.38</td><td class="closest"><b>Overlapping full-back</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Right-back"><th scope="row" data-sort="alex-freeman"><a href="./alex-freeman/">Alex Freeman</a><span>Villarreal CF, LaLiga</span><p>Alex Freeman ranks high for ball recovery and passing accuracy, but low for crossing.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Right-back">Right-back<small>United States</small></td><td class="figure" data-label="Age" data-sort="22" data-born="2004-08-09">22</td><td class="figure" data-label="Value" data-sort="30.0">€30m</td><td class="figure" data-label="Minutes" data-sort="1066">1,066</td><td class="figure" data-label="Rating" data-sort="7.39">7.39</td><td class="closest"><b>Ball-carrying full-back<br>Defensive full-back</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Centre-back"><th scope="row" data-sort="linus-gechter"><a href="./linus-gechter/">Linus Gechter</a><span>Hertha BSC, 2. Bundesliga</span><p>Gechter excels at interceptions, duels, and progressive volume, while long-ball accuracy lags behind.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Centre-back">Centre-back<small>Germany</small></td><td class="figure" data-label="Age" data-sort="">–</td><td class="figure" data-label="Value" data-sort="7.0">€7m</td><td class="figure" data-label="Minutes" data-sort="1433">1,433</td><td class="figure" data-label="Rating" data-sort="7.65">7.65</td><td class="closest"><b>Stopper</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Centre-back"><th scope="row" data-sort="jarrell-quansah"><a href="./jarrell-quansah/">Jarrell Quansah</a><span>Bayer 04 Leverkusen, Bundesliga</span><p>Quansah ranks high for line-breaking passes but low for defensive duel volume and success.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Centre-back">Centre-back<small>England</small></td><td class="figure" data-label="Age" data-sort="23" data-born="2003-01-29">23</td><td class="figure" data-label="Value" data-sort="60.0">€60m</td><td class="figure" data-label="Minutes" data-sort="1146">1,146</td><td class="figure" data-label="Rating" data-sort="7.05">7.05</td><td class="closest"><b>Ball-playing centre-back</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Right winger"><th scope="row" data-sort="leonel-flores"><a href="./leonel-flores/">Leonel Flores</a><span>CA Boca Juniors, Liga Profesional Argentina</span><p>Leonel Flores excels at ball carrying and shot volume, though finishing efficiency remains average.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Right winger">Right winger<small>Argentina</small></td><td class="figure" data-label="Age" data-sort="19" data-born="2007-02-06">19</td><td class="figure" data-label="Value" data-sort="17.5">€17.5m</td><td class="figure" data-label="Minutes" data-sort="1163">1,163</td><td class="figure" data-label="Rating" data-sort="7.27">7.27</td><td class="closest"><b>Ball carrier</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Centre-back"><th scope="row" data-sort="kike-salas"><a href="./kike-salas/">Kike Salas</a><span>Sevilla FC, LaLiga</span><p>Kike Salas ranks high for defensive volume and duels, but low for pass accuracy.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Centre-back">Centre-back<small>Spain</small></td><td class="figure" data-label="Age" data-sort="24" data-born="2002-04-23">24</td><td class="figure" data-label="Value" data-sort="20.0">€20m</td><td class="figure" data-label="Minutes" data-sort="1348">1,348</td><td class="figure" data-label="Rating" data-sort="7.24">7.24</td><td class="closest"><b>Stopper<br>Penalty-box defender</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Striker"><th scope="row" data-sort="kaio-jorge"><a href="./kaio-jorge/">Kaio Jorge</a><span>Cruzeiro, Campeonato Brasileiro Série A</span><p>Kaio Jorge ranks high for scoring and xG but low for aerial duels</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Striker">Striker<small>Brazil</small></td><td class="figure" data-label="Age" data-sort="24" data-born="2002-01-24">24</td><td class="figure" data-label="Value" data-sort="28.0">€28m</td><td class="figure" data-label="Minutes" data-sort="2401">2,401</td><td class="figure" data-label="Rating" data-sort="7.45">7.45</td><td class="closest"><b>Poacher</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Centre-back"><th scope="row" data-sort="sergi-dominguez"><a href="./sergi-dominguez/">Sergi Domínguez</a><span>GNK Dinamo Zagreb, 1. HNL</span><p>Sergi Domínguez ranks high for touches, aerial duels, and progression, but average defensively.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Centre-back">Centre-back<small>Spain</small></td><td class="figure" data-label="Age" data-sort="21" data-born="2005-04-01">21</td><td class="figure" data-label="Value" data-sort="12.0">€12m</td><td class="figure" data-label="Minutes" data-sort="988">988</td><td class="figure" data-label="Rating" data-sort="7.18">7.18</td><td class="closest"><b>Ball-playing centre-back</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+<tr data-position="Left-back"><th scope="row" data-sort="pedro-henrique"><a href="./pedro-henrique/">Pedro Henrique</a><span>Shakhtar Donetsk, Ukrainian Premier League</span><p>Pedro Henrique ranks high for passing and creativity, but near average for defensive duels.</p><time datetime="2027-01-01">Data from 1 January 2027</time></th><td class="place" data-sort="Left-back">Left-back<small>Brazil</small></td><td class="figure" data-label="Age" data-sort="24" data-born="2002-07-11">24</td><td class="figure" data-label="Value" data-sort="9.0">€9m</td><td class="figure" data-label="Minutes" data-sort="1052">1,052</td><td class="figure" data-label="Rating" data-sort="7.12">7.12</td><td class="closest"><b>Playmaking full-back</b><span class="steps" aria-hidden="true"><i class=above></i><i class=above></i><i class=above></i><i class=above></i></span><small>Strong match</small></td></tr>
+</tbody></table><p class="muted">League minutes this season. Values are estimates, mostly from Transfermarkt, and ratings are from FotMob where it has them.</p>
+</section>
+</div></div></main>
 </body>
 </html>

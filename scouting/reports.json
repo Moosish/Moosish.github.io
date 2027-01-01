@@ -7,7 +7,19 @@
   "club": "FC Kharkiv",
   "position": "Right-back",
   "finding": "Ilya Krupskyi stands out for attacking creativity and carrying, with moderate defensive volume.",
-  "shared": 1798815161.9397314
+  "shared": 1798815161.9397314,
+  "facts": {
+   "league": "Ukrainian Premier League",
+   "nationality": "Ukraine",
+   "born": "2004-10-02",
+   "minutes": 1350,
+   "rating": null,
+   "level": "Strong",
+   "value": 2.5,
+   "roles": [
+    "Ball-carrying full-back"
+   ]
+  }
  },
  {
   "id": "872bc5fe15d64480b5ec4384e897c02d",
@@ -17,7 +29,19 @@
   "club": "Vitória Guimarães SC",
   "position": "Right-back",
   "finding": "Tony Strata ranks high for chance creation and recoveries, but low for aerial duels won.",
-  "shared": 1798814974.5704129
+  "shared": 1798814974.5704129,
+  "facts": {
+   "league": "Liga Portugal",
+   "nationality": "Romania",
+   "born": "2004-09-07",
+   "minutes": 1205,
+   "rating": 7.38,
+   "level": "Strong",
+   "value": 5.0,
+   "roles": [
+    "Overlapping full-back"
+   ]
+  }
  },
  {
   "id": "685f75e492814b7ca4347f61ac10620c",
@@ -27,7 +51,20 @@
   "club": "Villarreal CF",
   "position": "Right-back",
   "finding": "Alex Freeman ranks high for ball recovery and passing accuracy, but low for crossing.",
-  "shared": 1798814806.5840232
+  "shared": 1798814806.5840232,
+  "facts": {
+   "league": "LaLiga",
+   "nationality": "United States",
+   "born": "2004-08-09",
+   "minutes": 1066,
+   "rating": 7.39,
+   "level": "Strong",
+   "value": 30.0,
+   "roles": [
+    "Ball-carrying full-back",
+    "Defensive full-back"
+   ]
+  }
  },
  {
   "id": "29c67cc226584fa2b1e001f97c9b8b23",
@@ -37,7 +74,19 @@
   "club": "Hertha BSC",
   "position": "Centre-back",
   "finding": "Gechter excels at interceptions, duels, and progressive volume, while long-ball accuracy lags behind.",
-  "shared": 1798814581.9959846
+  "shared": 1798814581.9959846,
+  "facts": {
+   "league": "2. Bundesliga",
+   "nationality": "Germany",
+   "born": null,
+   "minutes": 1433,
+   "rating": 7.65,
+   "level": "Strong",
+   "value": 7.0,
+   "roles": [
+    "Stopper"
+   ]
+  }
  },
  {
   "id": "e343d3e7963146129673765b960cd33e",
@@ -47,7 +96,19 @@
   "club": "Bayer 04 Leverkusen",
   "position": "Centre-back",
   "finding": "Quansah ranks high for line-breaking passes but low for defensive duel volume and success.",
-  "shared": 1798813896.8893633
+  "shared": 1798813896.8893633,
+  "facts": {
+   "league": "Bundesliga",
+   "nationality": "England",
+   "born": "2003-01-29",
+   "minutes": 1146,
+   "rating": 7.05,
+   "level": "Strong",
+   "value": 60.0,
+   "roles": [
+    "Ball-playing centre-back"
+   ]
+  }
  },
  {
   "id": "efe978d737664a0094e6dae9fc5b0de9",
@@ -57,7 +118,19 @@
   "club": "CA Boca Juniors",
   "position": "Right winger",
   "finding": "Leonel Flores excels at ball carrying and shot volume, though finishing efficiency remains average.",
-  "shared": 1798813503.2144458
+  "shared": 1798813503.2144458,
+  "facts": {
+   "league": "Liga Profesional Argentina",
+   "nationality": "Argentina",
+   "born": "2007-02-06",
+   "minutes": 1163,
+   "rating": 7.27,
+   "level": "Strong",
+   "value": 17.5,
+   "roles": [
+    "Ball carrier"
+   ]
+  }
  },
  {
   "id": "a7f0e7ef86dc44dca04326f07e8f25e9",
@@ -67,7 +140,20 @@
   "club": "Sevilla FC",
   "position": "Centre-back",
   "finding": "Kike Salas ranks high for defensive volume and duels, but low for pass accuracy.",
-  "shared": 1798813352.731025
+  "shared": 1798813352.731025,
+  "facts": {
+   "league": "LaLiga",
+   "nationality": "Spain",
+   "born": "2002-04-23",
+   "minutes": 1348,
+   "rating": 7.24,
+   "level": "Strong",
+   "value": 20.0,
+   "roles": [
+    "Stopper",
+    "Penalty-box defender"
+   ]
+  }
  },
  {
   "id": "85509d78ed524b32b8bb28b47817f3ed",
@@ -77,7 +163,19 @@
   "club": "Cruzeiro",
   "position": "Striker",
   "finding": "Kaio Jorge ranks high for scoring and xG but low for aerial duels",
-  "shared": 1798813235.9338286
+  "shared": 1798813235.9338286,
+  "facts": {
+   "league": "Campeonato Brasileiro Série A",
+   "nationality": "Brazil",
+   "born": "2002-01-24",
+   "minutes": 2401,
+   "rating": 7.45,
+   "level": "Strong",
+   "value": 28.0,
+   "roles": [
+    "Poacher"
+   ]
+  }
  },
  {
   "id": "85dce3cbc4cf45268cd5d6b69f9b2d5c",
@@ -87,7 +185,19 @@
   "club": "GNK Dinamo Zagreb",
   "position": "Centre-back",
   "finding": "Sergi Domínguez ranks high for touches, aerial duels, and progression, but average defensively.",
-  "shared": 1798813134.4398377
+  "shared": 1798813134.4398377,
+  "facts": {
+   "league": "1. HNL",
+   "nationality": "Spain",
+   "born": "2005-04-01",
+   "minutes": 988,
+   "rating": 7.18,
+   "level": "Strong",
+   "value": 12.0,
+   "roles": [
+    "Ball-playing centre-back"
+   ]
+  }
  },
  {
   "id": "1b02111ea2af46a3ad4e62aeff049ee2",
@@ -97,6 +207,18 @@
   "club": "Shakhtar Donetsk",
   "position": "Left-back",
   "finding": "Pedro Henrique ranks high for passing and creativity, but near average for defensive duels.",
-  "shared": 1798813005.559485
+  "shared": 1798813005.559485,
+  "facts": {
+   "league": "Ukrainian Premier League",
+   "nationality": "Brazil",
+   "born": "2002-07-11",
+   "minutes": 1052,
+   "rating": 7.12,
+   "level": "Strong",
+   "value": 9.0,
+   "roles": [
+    "Playmaking full-back"
+   ]
+  }
  }
 ]
