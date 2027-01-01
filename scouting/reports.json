@@ -7,7 +7,19 @@
   "club": "SL Benfica B",
   "position": "Defensive midfielder",
   "finding": "Rafael Quintas shows calm ball progression and solid duel metrics at Benfica B.",
-  "shared": 1798819767.7027776
+  "shared": 1798819767.7027776,
+  "facts": {
+   "league": "Liga Portugal 2",
+   "nationality": "Portugal",
+   "born": "2008-03-08",
+   "minutes": 966,
+   "rating": 6.85,
+   "level": "Strong",
+   "value": 1.0,
+   "roles": [
+    "Deep-lying playmaker"
+   ]
+  }
  },
  {
   "id": "a1af95f058514305b073ccf579791f4c",

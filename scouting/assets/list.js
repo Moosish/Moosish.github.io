@@ -47,7 +47,7 @@ if (players.length) {
 /* Sort */
 
 for (const [i, head] of [...document.querySelectorAll("#players thead th")].entries()) {
-  if (head.classList.contains("match")) continue;
+  if (head.classList.contains("closest")) continue;
   const words = !head.classList.contains("figure"), button = el("button", { type: "button" }, head.textContent);
   const arrow = el("span", { "aria-hidden": "true" });
   button.append(arrow);
