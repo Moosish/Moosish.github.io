@@ -1,5 +1,27 @@
 [
  {
+  "id": "73fadfde8bd24417a61e668ecceded87",
+  "slug": "tommaso-martinelli",
+  "gathered": 1798821302.0107925,
+  "name": "Tommaso Martinelli",
+  "club": "US Avellino 1912",
+  "position": "Goalkeeper",
+  "finding": "Martinelli ranks high for pass accuracy and shot-stopping, but low for claiming crosses.",
+  "shared": 1798821351.381421,
+  "facts": {
+   "league": "Serie B",
+   "nationality": "Italy",
+   "born": "2006-01-06",
+   "minutes": 1710,
+   "rating": 7.01,
+   "level": "Strong",
+   "value": 6.5,
+   "roles": [
+    "Shot-stopper"
+   ]
+  }
+ },
+ {
   "id": "50e479d3a7d14a7481681ba7e98375ba",
   "slug": "kasper-kiilerich",
   "gathered": 1798821216.2610817,
