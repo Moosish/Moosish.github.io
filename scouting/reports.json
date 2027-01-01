@@ -1,5 +1,27 @@
 [
  {
+  "id": "58e4dceeb4f14ae0826a1f8b4b0f3df2",
+  "slug": "adrian-arnu",
+  "gathered": 1798820670.798214,
+  "name": "Adrián Arnu",
+  "club": "Real Valladolid CF",
+  "position": "Striker",
+  "finding": "Adrián Arnu finishes at an extreme rate despite low shot and passing volume.",
+  "shared": 1798820755.665761,
+  "facts": {
+   "league": "LaLiga 2",
+   "nationality": "Spain",
+   "born": "2007-03-04",
+   "minutes": 1107,
+   "rating": 7.23,
+   "level": "Strong",
+   "value": 3.0,
+   "roles": [
+    "Poacher"
+   ]
+  }
+ },
+ {
   "id": "06b29b41d0f340c9ad87db5d6dad45a0",
   "slug": "amin-chiakha",
   "gathered": 1798820527.883716,
